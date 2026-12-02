@@ -1,0 +1,56 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
+ */
+package main;
+
+import java.util.Scanner;
+
+/**
+ *
+ * @author Davede faiska
+ */
+public class Exercicio1115Quadrante {
+
+    /**
+     * @param args the command line arguments
+     */
+    public static void main(String[] args) {
+        // TODO code application logic here
+        Scanner sc =  new Scanner(System.in);
+        
+        // Declaração de variaveis
+        int x, y;
+        
+        // Laço de repetiçao usado para executar o codigo pelo menos uma vez
+        do{
+            
+            // Interação com o usuario
+            x = sc.nextInt();
+            y = sc.nextInt();
+            
+            // Condições para verificar os quadrantes de cada interação do usuario
+            if(x > 0 && y > 0){
+                System.out.println("primeiro");
+            }
+            else if(x < 0 && y > 0){
+                System.out.println("segundo");
+            }
+            else if(x < 0 && y < 0){
+                System.out.println("terceiro");
+            }
+            else if(x >  0 && y < 0){
+                System.out.println("quarto");
+            }
+            // Se o usuario digitar 0 o codigo para e sai do laço
+            else if(x == 0 || y == 0){
+                break;
+            }
+            
+        }while(x != 0 || y != 0);
+        
+        
+        sc.close();
+    }
+    
+}
